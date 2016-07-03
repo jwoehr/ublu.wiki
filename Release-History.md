@@ -1,4 +1,3 @@
-# Release History
 ## Prehistory
 Ublu was an internal tool. We started with separate utilities in a Java library and wove them together in shell scripts. It quickly became apparent that objects had to be passed back and forth between utilities. Ublu is the language that wove the utilities together.
 
