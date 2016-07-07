@@ -9,7 +9,7 @@ I guess you could call it that. I call it an "object disoriented" language.
 The language hides the object complexity of Java from the user, though Ublu actually is a full Java interpreter (see the 
 calljava command for example).
 
-This is not the first language I coded on top of Java. See FIJI http:/fiji.sourceforge.net
+This is not the first language I coded on top of Java. See [FIJI] (http:/fiji.sourceforge.net).
 
 I've been using jt400/jtopen since 1997 or so. If you look in the jtopen source tree there's still some of my 
 contributed example code under /qc
