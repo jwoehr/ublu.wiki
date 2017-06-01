@@ -1,5 +1,5 @@
 Ublu was noted August 17, 2016 in the IT Jungle article
-[Ublu: A Modern Band-Aid for Legacy i Ills] (http://www.itjungle.com/tfh/tfh081716-story01.html)
+[Ublu: A Modern Band-Aid for Legacy i Ills](http://www.itjungle.com/tfh/tfh081716-story01.html)
 
 ***
 
