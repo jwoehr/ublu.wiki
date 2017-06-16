@@ -1,4 +1,5 @@
 ## 1.1.7
 * Better interpretive console as Java support for console applications is poor.
   * [Goublu](/jwoehr/goublu) is my Go Language implementation of a better console for interactive Ublu use.
+      * Goublu requires the head of the Ublu master branch, some changes were made post-1.1.6 to support Goublu
 * Test suite
