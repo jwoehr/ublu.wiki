@@ -3,5 +3,5 @@ Copyright (c) 2015, [Absolute Performance, Inc.](http://www.absolute-performance
 Copyright (c) 2017, [Jack J. Woehr](jwoehr@softwoehr.com), [SoftWoehrLLC](http://www.softwoehr.com)  
 All rights reserved. See file LICENSE for BSD-2-style license information.
 
-* [[Internet comments about Ublu]]
+* [[Articles and Comments about Ublu]]
 * [[Ublu Roadmap]]
