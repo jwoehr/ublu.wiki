@@ -5,4 +5,5 @@ All rights reserved. See file LICENSE for BSD-2-style license information.
 
 * [[Articles and Comments about Ublu]]
 * [[Ublu Blog]]
+  * [2017-09-25 NetBeans properties changed](Ublu-Blog#2017-09-25-netbeans-properties-changed)
 * [[Ublu Roadmap]]
