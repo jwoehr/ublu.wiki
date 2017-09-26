@@ -1,3 +1,5 @@
+
+* [COMMON Fall 2017 Session 25AH Intro to Ublu: an IBM i Language!](https://commonf17.sched.com/event/267425b646ede765d68432767fb46dcd)
 * [Let’s Learn About Ublu](http://www.ibmsystemsmag.com/Blogs/Open-Your-i/June-2017/Let%E2%80%99s-Learn-About-Ublu/), IBM Systems Magazine, June 16, 2017
 * [Ublu: A Modern Band-Aid for Legacy i Ills](http://www.itjungle.com/tfh/tfh081716-story01.html), IT Jungle, August 17, 2016
 
